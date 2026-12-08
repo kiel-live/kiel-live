@@ -32,7 +32,8 @@ services:
     depends_on:
       - nats
   kvg:
-    image: anbraten/kiel-live-kvg:latest@sha256:a1a89c9947a8e82ba2cf28a917d5ced2c59041223f0ab955c7589b15823d1873
+    # Image version not up-to-date, before deployment check for newest version at https://github.com/kiel-live/kiel-live/pkgs/container/kvg-collector
+    image: ghcr.io/kiel-live/kvg-collector:v2.18.4@sha256:b8e85bbf067be551f570712362b2466e16b48d5effe441c96b3e99758979463d
     environment:
       - COLLECTOR_SERVER=nats
       - COLLECTOR_TOKEN=${COLLECTOR_TOKEN}
