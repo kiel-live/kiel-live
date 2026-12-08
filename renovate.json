@@ -3,8 +3,7 @@
   "extends": [
     "config:best-practices",
     ":maintainLockFilesWeekly",
-    ":enablePreCommit",
-    "schedule:daily"
+    ":enablePreCommit"
   ],
   "timezone": "Europe/Berlin",
   "dependencyDashboard": {
