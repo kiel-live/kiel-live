@@ -60,7 +60,7 @@
     "vite-plugin-csp-guard": "4.0.1",
     "vite-plugin-pwa": "2.0.0",
     "vitest": "5.1.2",
-    "vue-tsc": "3.3.14",
+    "vue-tsc": "3.4.0",
     "workbox-build": "7.4.1",
     "workbox-window": "7.4.1",
     "yaml-eslint-parser": "2.1.0"
