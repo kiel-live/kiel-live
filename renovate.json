@@ -51,6 +51,16 @@
   ],
   "packageRules": [
     {
+      "description": "The kvg collector image in the docs example compose file is pinned manually to a release tag, don't auto-update it",
+      "matchFileNames": [
+        "docs/docker-compose.yml"
+      ],
+      "matchPackageNames": [
+        "ghcr.io/kiel-live/kvg-collector"
+      ],
+      "enabled": false
+    },
+    {
       "matchManagers": [
         "gomod"
       ],
