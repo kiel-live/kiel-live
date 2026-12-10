@@ -13,7 +13,7 @@ services:
       - ./nats/nats-server.conf:/nats-server.conf
     command: -c /nats-server.conf
   setup:
-    image: natsio/nats-box:0.19.7@sha256:ffce8bd103383f179f8c7f11cf645726acf5d17280706c530c3b342dbe16334c
+    image: natsio/nats-box:0.20.2@sha256:5162fca0f56ebe6f78e612e1ded143ce978e088393476033020e6251358dba6f
     environment:
       - NATS_URL=server:4222
       - NATS_USER=admin
