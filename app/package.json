@@ -30,7 +30,7 @@
     "maplibre-gl": "6.4.1",
     "micromark": "4.0.3",
     "vue": "3.5.47",
-    "vue-i18n": "11.4.25",
+    "vue-i18n": "11.4.26",
     "vue-router": "5.6.1"
   },
   "devDependencies": {
@@ -60,7 +60,7 @@
     "vite-plugin-csp-guard": "4.0.1",
     "vite-plugin-pwa": "2.0.0",
     "vitest": "5.1.2",
-    "vue-tsc": "3.4.0",
+    "vue-tsc": "3.4.1",
     "workbox-build": "7.4.1",
     "workbox-window": "7.4.1",
     "yaml-eslint-parser": "2.1.0"
