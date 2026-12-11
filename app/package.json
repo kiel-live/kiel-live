@@ -5,7 +5,7 @@
   "type": "module",
   "engines": {
     "node": "26.15.0",
-    "pnpm": "12.16.1"
+    "pnpm": "12.28.0"
   },
   "scripts": {
     "dev": "VITE_BUILD_DATE=$(date '+%d.%m.%Y %H:%M:%S') vite",
@@ -65,5 +65,5 @@
     "workbox-window": "7.4.1",
     "yaml-eslint-parser": "2.1.0"
   },
-  "packageManager": "pnpm@12.16.1"
+  "packageManager": "pnpm@12.28.0"
 }
