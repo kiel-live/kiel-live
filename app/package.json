@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@nats-io/jetstream": "3.4.0",
-    "@nats-io/nats-core": "3.4.0",
+    "@nats-io/nats-core": "3.5.0",
     "@vueuse/core": "15.1.0",
     "canvas-confetti": "1.9.4",
     "fuse.js": "7.5.0",
