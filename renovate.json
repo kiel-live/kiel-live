@@ -12,7 +12,7 @@
   "semanticCommits": "enabled",
   "rangeStrategy": "pin",
   "prConcurrentLimit": 5,
-  "rebaseWhen": "conflicted",
+  "rebaseWhen": "auto",
   "automergeType": "branch",
   "platformAutomerge": false,
   "major": {
@@ -76,6 +76,12 @@
         "/^vite/",
         "/^@vite/",
         "/^@intlify/"
+      ]
+    },
+    {
+      "groupName": "nats.js",
+      "matchSourceUrls": [
+        "https://github.com/nats-io/nats.js"
       ]
     },
     {
