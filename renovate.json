@@ -15,6 +15,11 @@
   "rebaseWhen": "auto",
   "automergeType": "branch",
   "platformAutomerge": false,
+  "lockFileMaintenance": {
+    "prConcurrentLimit": 0,
+    "branchConcurrentLimit": 0,
+    "prHourlyLimit": 0
+  },
   "major": {
     "automerge": false
   },
