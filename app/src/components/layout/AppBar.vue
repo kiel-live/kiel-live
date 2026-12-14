@@ -33,7 +33,7 @@
 </template>
 
 <script lang="ts" setup>
-import { computed, toRef } from 'vue';
+import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRoute, useRouter } from 'vue-router';
 
@@ -41,13 +41,7 @@ import { api } from '~/api';
 import Button from '~/components/atomic/Button.vue';
 import { useUpdate } from '~/compositions/useUpdate';
 
-const props = defineProps<{
-  searchInput: string;
-}>();
-
-const emit = defineEmits<{
-  (e: 'update:search-input', searchInput: string): void;
-}>();
+const searchInput = defineModel<string>('searchInput');
 
 const { isConnected } = api;
 
@@ -56,13 +50,12 @@ const route = useRoute();
 const router = useRouter();
 const { needRefresh, updateApp } = useUpdate();
 
-const searchInput = toRef(props, 'searchInput');
 const internalSearchInput = computed({
   get() {
     return searchInput.value;
   },
   set(_searchInput: string) {
-    emit('update:search-input', _searchInput);
+    searchInput.value = _searchInput;
 
     if (_searchInput.length > 0 && route.name !== 'search') {
       void router.push({ name: 'search' });
