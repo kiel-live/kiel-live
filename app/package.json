@@ -31,7 +31,7 @@
     "micromark": "4.0.3",
     "vue": "3.5.47",
     "vue-i18n": "11.4.29",
-    "vue-router": "5.7.0"
+    "vue-router": "5.7.1"
   },
   "devDependencies": {
     "@antfu/eslint-config": "10.0.0",
