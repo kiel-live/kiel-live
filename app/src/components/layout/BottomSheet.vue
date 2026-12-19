@@ -1,7 +1,7 @@
 <template>
   <div
     v-show="isOpen"
-    class="shadow-top absolute right-0 bottom-0 left-0 z-10 flex w-full flex-col rounded-t-2xl bg-white px-4 pt-2 pb-0 transition dark:border-neutral-950 dark:bg-neutral-800 dark:text-gray-300"
+    class="shadow-top absolute right-0 bottom-0 left-0 z-10 flex w-full flex-col rounded-t-2xl bg-white px-4 pt-2 pb-0 motion-safe:transition dark:border-neutral-950 dark:bg-neutral-800 dark:text-gray-300"
     :class="{
       'max-h-0 overflow-hidden': actualSize === 'closed',
       'max-h-[calc(100%-var(--safe-area-top)-var(--app-bar-space))]': actualSize !== 'closed',
@@ -122,7 +122,9 @@ onUnmounted(() => {
 </script>
 
 <style scoped>
-.fade {
-  transition: height 0.15s ease;
+@media (prefers-reduced-motion: no-preference) {
+  .fade {
+    transition: height 0.15s ease;
+  }
 }
 </style>
