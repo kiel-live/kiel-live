@@ -61,7 +61,10 @@
       </div>
       <NoData v-else>{{ t('trip_expired') }}</NoData>
     </template>
-    <i-ph-circle-notch v-else-if="vehicle.tripId !== ''" class="mx-auto mt-4 animate-spin text-3xl" />
+    <div v-else-if="vehicle.tripId !== ''" class="mx-auto mt-4 flex flex-col items-center gap-2">
+      <i-ph-circle-notch class="animate-spin text-3xl motion-reduce:hidden" />
+      <span class="text-lg">{{ t('loading') }}</span>
+    </div>
     <!-- eslint-disable-next-line vue/no-v-html -->
     <span v-if="vehicleDescription" class="prose" v-html="vehicleDescription" />
   </div>
@@ -130,9 +133,14 @@ onUnmounted(async () => {
   left: calc(50% - 1rem);
   top: calc(50% - 1rem);
   transform: translate(-50%, -50%);
-  animation: pulsate 1.5s ease-out;
-  animation-iteration-count: infinite;
   opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pulsating {
+    animation: pulsate 1.5s ease-out;
+    animation-iteration-count: infinite;
+  }
 }
 
 @keyframes pulsate {

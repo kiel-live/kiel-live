@@ -84,7 +84,10 @@
       <NoData v-if="sortedDepartures && sortedDepartures.length === 0">
         {{ t('no_bus_wants_to_stop_here_right_now') }}
       </NoData>
-      <i-ph-circle-notch v-if="!sortedDepartures && !stop.vehicles" class="m-auto animate-spin text-3xl" />
+      <div v-if="!sortedDepartures && !stop.vehicles" class="m-auto flex flex-col items-center gap-2">
+        <i-ph-circle-notch class="animate-spin text-3xl motion-reduce:hidden" />
+        <span class="text-lg">{{ t('loading') }}</span>
+      </div>
     </div>
   </div>
   <NoData v-else>

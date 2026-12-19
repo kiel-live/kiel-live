@@ -32,4 +32,17 @@ defineProps<{
   transform: translateY(-5%);
   height: 105% !important;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-enter-active,
+  .fade-leave-active {
+    transition: opacity 0.3s ease;
+  }
+
+  .fade-enter-from,
+  .fade-leave-to {
+    transform: none;
+    height: 100% !important;
+  }
+}
 </style>

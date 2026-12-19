@@ -62,7 +62,14 @@ watch(
         return;
       }
 
-      void confetti({ particleCount: 100, spread: 70, origin: { y: 1.1 }, startVelocity: 90, zIndex: 2000 });
+      void confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 1.1 },
+        startVelocity: 90,
+        zIndex: 2000,
+        disableForReducedMotion: true,
+      });
     }, 250);
   },
   { immediate: true },
