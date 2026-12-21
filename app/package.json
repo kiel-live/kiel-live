@@ -29,9 +29,9 @@
     "fuse.js": "7.5.0",
     "maplibre-gl": "6.22.0",
     "micromark": "4.0.3",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-i18n": "11.5.2",
-    "vue-router": "5.7.2"
+    "vue-router": "5.7.6"
   },
   "devDependencies": {
     "@antfu/eslint-config": "10.0.0",
@@ -46,7 +46,7 @@
     "@types/canvas-confetti": "1.9.0",
     "@types/geojson": "7946.0.16",
     "@types/node": "26.6.12",
-    "@vitejs/plugin-vue": "6.1.1",
+    "@vitejs/plugin-vue": "6.1.2",
     "eslint": "10.17.0",
     "eslint-plugin-promise": "7.3.0",
     "eslint-plugin-vue-scoped-css": "3.1.4",
