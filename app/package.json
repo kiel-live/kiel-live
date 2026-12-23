@@ -40,7 +40,7 @@
     "@iconify-json/mdi": "1.2.3",
     "@iconify-json/ph": "1.2.2",
     "@intlify/eslint-plugin-vue-i18n": "4.5.1",
-    "@intlify/unplugin-vue-i18n": "11.2.9",
+    "@intlify/unplugin-vue-i18n": "11.2.10",
     "@playwright/test": "1.66.1",
     "@tailwindcss/vite": "4.3.5",
     "@types/canvas-confetti": "1.9.0",
@@ -60,7 +60,7 @@
     "vite-plugin-csp-guard": "4.0.1",
     "vite-plugin-pwa": "2.0.0",
     "vitest": "5.1.2",
-    "vue-tsc": "3.4.3",
+    "vue-tsc": "3.4.4",
     "workbox-build": "7.4.1",
     "workbox-window": "7.4.1",
     "yaml-eslint-parser": "2.1.0"
