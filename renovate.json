@@ -16,6 +16,7 @@
   "automergeType": "branch",
   "platformAutomerge": false,
   "lockFileMaintenance": {
+    "minimumReleaseAge": null,
     "prConcurrentLimit": 0,
     "branchConcurrentLimit": 0,
     "prHourlyLimit": 0
