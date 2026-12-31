@@ -30,7 +30,7 @@
     "maplibre-gl": "6.23.1",
     "micromark": "4.0.3",
     "vue": "3.5.48",
-    "vue-i18n": "11.7.1",
+    "vue-i18n": "11.7.2",
     "vue-router": "5.7.7"
   },
   "devDependencies": {
@@ -40,7 +40,7 @@
     "@iconify-json/mdi": "1.2.3",
     "@iconify-json/ph": "1.2.2",
     "@intlify/eslint-plugin-vue-i18n": "4.5.1",
-    "@intlify/unplugin-vue-i18n": "11.2.10",
+    "@intlify/unplugin-vue-i18n": "11.3.0",
     "@playwright/test": "1.66.1",
     "@tailwindcss/vite": "4.3.5",
     "@types/canvas-confetti": "1.9.0",
